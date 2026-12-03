@@ -160,7 +160,7 @@ const washington = {
 
 | 🎓 Formação | 🏛️ Instituição | 📅 Status |
 |---|---|---|
-| Análise e Desenvolvimento de Sistemas | Anhanguera | 🔄 Em andamento |
+| Graduação em Análise e Desenvolvimento de Sistemas | Anhanguera | ✅ Concluído |
 | Técnico em Mecatrônica | CETEP RMS | ✅ Concluído |
 
 </div>
